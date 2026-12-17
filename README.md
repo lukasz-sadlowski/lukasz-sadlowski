@@ -1,103 +1,181 @@
 # Hi, I'm Łukasz Sadłowski 👋
 
-### Logistics Process Engineering | Intelligent Automation | AI Solutions
+### Logistics | Process Improvement | Automation | AI
 
-I am a logistics professional with over 3 years of experience at Imperial Brands, combining operational expertise with a passion for process improvement and digital automation.
+I work in logistics, but I've always been interested in finding better and simpler ways of doing things.
 
-I focus on identifying inefficiencies, simplifying business processes, and developing practical solutions using Microsoft technologies, SAP, and AI.
+Over the years, I've become increasingly curious about technology and how it can help solve everyday problems at work.
 
-My projects originate from real operational challenges and are driven by my own initiative to improve the way people work.
+I'm mostly self-taught when it comes to automation and digital tools. I enjoy learning by doing, experimenting with new ideas, and figuring things out along the way.
+
+A lot of what I've learned started with a simple thought:
+
+**"There must be an easier way to do this."** 💡
+
+That's what got me interested in process improvement, automation, and eventually AI.
+
+I'm still learning, still experimenting, and always looking for something new to try.
 
 ---
 
 ## 🚀 What I Do
 
-- ⚙️ Business Process Automation & RPA
-- 🤖 AI Agents & Intelligent Workflows
-- 📊 Data Analytics & Reporting Automation
-- 📦 Logistics Process Improvement
-- 🔗 SAP & Microsoft 365 Integration
+My main background is in logistics, but I also enjoy working on projects that combine business processes with technology.
+
+Some of the areas I work with:
+
+- ⚙️ **Process Automation & RPA**  
+  Finding repetitive tasks and exploring ways to automate them.
+
+- 🤖 **AI Agents & Intelligent Workflows**  
+  Building and testing AI-based solutions that can help with everyday tasks and information retrieval.
+
+- 📊 **Data & Reporting**  
+  Working with Excel, Power Query, and Power BI to make data easier to use and understand.
+
+- 📦 **Logistics Process Improvement**  
+  Looking at how things work, identifying problems, and trying to make processes simpler.
+
+- 🔗 **SAP & Microsoft 365**  
+  Exploring ways to connect different systems and reduce manual work.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-**Automation**
+These are some of the tools I've worked with or explored through my projects.
+
+### Automation
 - Power Automate Cloud
 - Power Automate Desktop
 - VBA
 - SAP GUI Scripting
 
-**Artificial Intelligence**
+### AI & Intelligent Solutions
 - Microsoft Copilot Studio
-- AI Agent Development
-- Microsoft Teams Integration
+- Microsoft 365 Copilot
+- AI Agents
+- Microsoft Teams & Adaptive Cards
 
-**Data & Analytics**
+### Data & Analytics
 - Microsoft Excel
 - Power Query
 - Power BI
 - SAP BW
 
-**Business Systems**
-- SAP ERP
-- SharePoint
+### Enterprise Tools
+- SAP GUI
+- Microsoft SharePoint
+- Microsoft Outlook
+- Microsoft Teams
 - Microsoft 365
 
----
-
-## 📂 Featured Projects
-
-### 🤖 AI Logistics Assistant
-AI-powered assistant supporting logistics operations through natural-language queries and integration with business knowledge sources.
-
-**Technologies:** Copilot Studio, Power Automate, Teams, SharePoint
-
-### ⚙️ SAP Order Processing Automation
-RPA solution designed to automate order-processing activities across Outlook, Excel, and SAP.
-
-**Technologies:** Power Automate Desktop, SAP GUI, Excel
-
-### 📦 Warehouse Stock Optimization
-Data-driven inventory analysis supporting stock redistribution decisions.
-
-**Technologies:** Microsoft Excel
-
-### 📊 SAP Reporting Automation
-Automation and improvement of SAP reporting processes using Excel-based solutions.
-
-**Technologies:** SAP BW, Excel, Power Query, VBA
-
-### 🧾 Invoice Processing Automation
-Automation of repetitive activities related to invoice data preparation and processing.
-
-**Technologies:** Power Automate, Power Automate Desktop, SAP
+I'm not claiming to be an expert in every tool on this list. Some I've used extensively, while others I'm still exploring and learning.
 
 ---
 
-## 🎯 Professional Focus
+## 📂 My Projects
 
-I am particularly interested in opportunities involving:
+This is where I share some of the things I've worked on, experimented with, or learned along the way.
 
-- Process Engineering
-- Business Process Improvement
-- Intelligent Automation
+The projects focus on technical ideas, general workflows, and practical applications of automation and AI.
+
+### 🔹 SAP Order Processing Automation | RPA Case Study
+
+**Tools:** Power Automate Desktop, SAP GUI, Outlook, Excel
+
+A technical case study showing how different applications can work together to support order-processing activities.
+
+It covers:
+- Processing incoming emails
+- Extracting order information
+- Checking for duplicates
+- Automating SAP GUI interactions
+- Working with Excel records
+- Handling documents and exceptions
+
+The focus is on automation concepts, workflow design, and the technologies involved.
+
+### 🔹 AI Logistics Assistant
+
+**Tools:** Microsoft Copilot Studio, SharePoint, Power Automate, Teams
+
+An AI assistant project exploring how AI can help people find information and support everyday logistics activities.
+
+Some of the areas I've worked on:
+- Connecting an AI agent to knowledge sources
+- Retrieving information from SharePoint
+- Building automated workflows
+- Integrating an agent with Microsoft Teams
+- Testing and improving responses
+
+This is an ongoing area of learning and experimentation.
+
+### 🔹 Logistics Data & Reporting
+
+**Tools:** Excel, Power Query, Power BI, SAP BW
+
+Projects and experiments focused on making logistics data easier to access, organize, and analyze.
+
+Topics include:
+- Data extraction and transformation
+- Inventory reporting
+- SAP data
+- Reporting automation
+- Improving data visibility
+
+---
+
+## 🧠 What Drives Me
+
+I've always been curious about how things work.
+
+When I come across a repetitive task or a complicated process, I often start wondering whether there's a better way to handle it.
+
+Sometimes that means learning a new tool. Sometimes it means experimenting with an idea that might not work the first time.
+
+I don't have a traditional IT background. Most of what I know about automation and AI comes from curiosity, independent learning, trial and error, and practical projects.
+
+And honestly, that's probably the part I enjoy most.
+
+**Learning something new and then finding a way to put it to use.**
+
+---
+
+## 🎯 What I'm Interested In
+
+I'm particularly interested in developing further in areas such as:
+
+- Logistics Process Engineering
+- Process Improvement & Optimization
+- Business Automation
+- Microsoft Power Platform
+- AI Agents & Intelligent Automation
+- Data Analytics
 - Digital Transformation
-- Logistics Technology
-- AI-Powered Business Solutions
+
+I enjoy the combination of logistics knowledge, problem-solving, and technology.
+
+I'm interested in opportunities where I can continue learning, work on interesting challenges, and help make everyday processes a little better.
 
 ---
 
-## 📌 Portfolio Development
+## 💡 How I Approach Problems
 
-I am currently documenting my automation and process improvement projects as technical case studies.
+My approach is usually pretty simple:
 
-Each case study will explain the business challenge, solution design, technologies, implementation approach, and lessons learned.
+**Understand the problem → Explore ideas → Try something → Test it → Improve it**
 
-Public materials will use demonstration data and exclude confidential business information.
+Not every idea works the first time, and that's fine.
+
+I think experimenting, making mistakes, and learning from them is often the best way to develop useful solutions.
 
 ---
 
-### 💡 My Approach
+## 📫 Let's Connect
 
-**Understand the process. Identify the problem. Design the solution. Automate what matters.**
+I'm always happy to connect with people interested in logistics, automation, process improvement, and AI.
+
+Whether it's sharing ideas, discussing projects, or learning something new, feel free to reach out!
+
+**Łukasz Sadłowski**
