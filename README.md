@@ -1,181 +1,91 @@
 # Hi, I'm Łukasz Sadłowski 👋
 
-### Logistics | Process Improvement | Automation | AI
+### AI & Business Process Automation | Digital Transformation | Microsoft Power Platform
 
-I work in logistics, but I've always been interested in finding better and simpler ways of doing things.
+**Toruń, Poland** · [LinkedIn](https://www.linkedin.com/in/%C5%82ukasz-sad%C5%82owski-6bb4a4175) · [Excivanta — live project](https://excivanta.sadlowski-lukasz85.workers.dev/)
 
-Over the years, I've become increasingly curious about technology and how it can help solve everyday problems at work.
+I combine professional experience in logistics and business process management with practical applications of generative AI, low-code automation and data analytics. As a distribution logistics process coordinator, I map processes, identify inefficiencies and develop tools that support operational teams.
 
-I'm mostly self-taught when it comes to automation and digital tools. I enjoy learning by doing, experimenting with new ideas, and figuring things out along the way.
-
-A lot of what I've learned started with a simple thought:
-
-**"There must be an easier way to do this."** 💡
-
-That's what got me interested in process improvement, automation, and eventually AI.
-
-I'm still learning, still experimenting, and always looking for something new to try.
+My focus is on turning real business problems into useful, testable digital solutions — from AI agents and RPA workflows to reporting automation and independent digital products.
 
 ---
 
-## 🚀 What I Do
+## Featured projects
 
-My main background is in logistics, but I also enjoy working on projects that combine business processes with technology.
+### 🌐 Excivanta — Independent Digital Platform
 
-Some of the areas I work with:
+**Live website · Independent project**
 
-- ⚙️ **Process Automation & RPA**  
-  Finding repetitive tasks and exploring ways to automate them.
+A bilingual industry portal focused on excise, logistics and technology. I define the product scope, develop the service with generative AI assistance, and test its functionality. Current work includes monitoring changes in public regulatory sources and piloting AI-assisted editorial workflows with human review.
 
-- 🤖 **AI Agents & Intelligent Workflows**  
-  Building and testing AI-based solutions that can help with everyday tasks and information retrieval.
+- **Technologies:** Cloudflare Workers, Workers AI (pilot), EUR-Lex / CELLAR
+- **My role:** Product definition, AI-assisted development, functional testing and iterative improvement
+- **[Visit Excivanta ↗](https://excivanta.sadlowski-lukasz85.workers.dev/)**
 
-- 📊 **Data & Reporting**  
-  Working with Excel, Power Query, and Power BI to make data easier to use and understand.
+The source repository remains private.
 
-- 📦 **Logistics Process Improvement**  
-  Looking at how things work, identifying problems, and trying to make processes simpler.
+### 🤖 AI Logistics Assistant
 
-- 🔗 **SAP & Microsoft 365**  
-  Exploring ways to connect different systems and reduce manual work.
+**Tested prototype**
 
----
+A knowledge-based AI assistant designed to support logistics operations and help users retrieve information in natural language.
 
-## 🛠️ Technologies & Tools
+- Connect knowledge sources and design agent workflows.
+- Test responses, Teams integration and Adaptive Cards; assess data-access limitations.
+- **Technologies:** Microsoft Copilot Studio, SharePoint, Excel, Power Automate, Teams
 
-These are some of the tools I've worked with or explored through my projects.
+### ⚙️ SAP Order Processing Automation
 
-### Automation
-- Power Automate Cloud
-- Power Automate Desktop
-- VBA
-- SAP GUI Scripting
+**Documented RPA workflow**
 
-### AI & Intelligent Solutions
-- Microsoft Copilot Studio
-- Microsoft 365 Copilot
-- AI Agents
-- Microsoft Teams & Adaptive Cards
+An end-to-end automation design covering incoming emails, order-data extraction, duplicate checks, SAP GUI interactions, document handling and Excel-based record updates.
 
-### Data & Analytics
-- Microsoft Excel
-- Power Query
-- Power BI
-- SAP BW
+- **Technologies:** Power Automate Desktop, SAP GUI Scripting, Outlook, Excel
+- **My role:** Process analysis, workflow design and exception-handling logic
 
-### Enterprise Tools
-- SAP GUI
-- Microsoft SharePoint
-- Microsoft Outlook
-- Microsoft Teams
-- Microsoft 365
+### 📚 Automated Knowledge Base
 
-I'm not claiming to be an expert in every tool on this list. Some I've used extensively, while others I'm still exploring and learning.
+**Tested workflow**
+
+An automated approach to organizing emails, attachments and question-and-answer records so operational knowledge can be captured and accessed more easily.
+
+- **Technologies:** Power Automate Cloud, Outlook, SharePoint, Excel
+- **My role:** Workflow design, data structure, link validation and functional testing
+
+### 📊 Logistics Data & Reporting
+
+**Selected professional work**
+
+Reporting and ERP process improvements, including SAP data preparation, automated reporting, data transformation and operational dashboards.
+
+- **Technologies:** Power BI, Power Query, Excel, VBA, SAP BW / ECC
+- **Focus:** Data quality, process visibility and reducing repetitive manual work
 
 ---
 
-## 📂 My Projects
+## Technologies & skills
 
-This is where I share some of the things I've worked on, experimented with, or learned along the way.
+| Area | Tools and capabilities |
+| --- | --- |
+| **Generative AI** | Microsoft Copilot Studio, Microsoft 365 Copilot, AI agents, prompt design, knowledge sources, response testing |
+| **Automation & RPA** | Power Automate Cloud & Desktop, VBA, SAP GUI Scripting, workflow design, conditional logic |
+| **Data & analytics** | Power BI, Power Query, Excel, SAP BW, SQL fundamentals |
+| **Enterprise systems** | SAP ECC, SAP SRM, SharePoint, Outlook, Teams, Microsoft 365, Adaptive Cards |
+| **Digital products** | AI-assisted development, Cloudflare Workers, functional testing, iteration |
+| **Business processes** | Process mapping, requirements analysis, optimization, cross-functional collaboration |
 
-The projects focus on technical ideas, general workflows, and practical applications of automation and AI.
+## Professional background
 
-### 🔹 SAP Order Processing Automation | RPA Case Study
+- Distribution logistics process coordination, process improvement and reporting automation.
+- Postgraduate studies in Big Data Engineering and Business Logistics.
+- Master's degree in Management (Logistics Management).
 
-**Tools:** Power Automate Desktop, SAP GUI, Outlook, Excel
+**How I work:** Understand the business problem → Map the process → Design a solution → Test and validate → Improve.
 
-A technical case study showing how different applications can work together to support order-processing activities.
+## Let's connect
 
-It covers:
-- Processing incoming emails
-- Extracting order information
-- Checking for duplicates
-- Automating SAP GUI interactions
-- Working with Excel records
-- Handling documents and exceptions
+I'm interested in opportunities where AI, automation and data can improve everyday business operations and support digital transformation.
 
-The focus is on automation concepts, workflow design, and the technologies involved.
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/%C5%82ukasz-sad%C5%82owski-6bb4a4175)**
 
-### 🔹 AI Logistics Assistant
-
-**Tools:** Microsoft Copilot Studio, SharePoint, Power Automate, Teams
-
-An AI assistant project exploring how AI can help people find information and support everyday logistics activities.
-
-Some of the areas I've worked on:
-- Connecting an AI agent to knowledge sources
-- Retrieving information from SharePoint
-- Building automated workflows
-- Integrating an agent with Microsoft Teams
-- Testing and improving responses
-
-This is an ongoing area of learning and experimentation.
-
-### 🔹 Logistics Data & Reporting
-
-**Tools:** Excel, Power Query, Power BI, SAP BW
-
-Projects and experiments focused on making logistics data easier to access, organize, and analyze.
-
-Topics include:
-- Data extraction and transformation
-- Inventory reporting
-- SAP data
-- Reporting automation
-- Improving data visibility
-
----
-
-## 🧠 What Drives Me
-
-I've always been curious about how things work.
-
-When I come across a repetitive task or a complicated process, I often start wondering whether there's a better way to handle it.
-
-Sometimes that means learning a new tool. Sometimes it means experimenting with an idea that might not work the first time.
-
-I don't have a traditional IT background. Most of what I know about automation and AI comes from curiosity, independent learning, trial and error, and practical projects.
-
-And honestly, that's probably the part I enjoy most.
-
-**Learning something new and then finding a way to put it to use.**
-
----
-
-## 🎯 What I'm Interested In
-
-I'm particularly interested in developing further in areas such as:
-
-- Logistics Process Engineering
-- Process Improvement & Optimization
-- Business Automation
-- Microsoft Power Platform
-- AI Agents & Intelligent Automation
-- Data Analytics
-- Digital Transformation
-
-I enjoy the combination of logistics knowledge, problem-solving, and technology.
-
-I'm interested in opportunities where I can continue learning, work on interesting challenges, and help make everyday processes a little better.
-
----
-
-## 💡 How I Approach Problems
-
-My approach is usually pretty simple:
-
-**Understand the problem → Explore ideas → Try something → Test it → Improve it**
-
-Not every idea works the first time, and that's fine.
-
-I think experimenting, making mistakes, and learning from them is often the best way to develop useful solutions.
-
----
-
-## 📫 Let's Connect
-
-I'm always happy to connect with people interested in logistics, automation, process improvement, and AI.
-
-Whether it's sharing ideas, discussing projects, or learning something new, feel free to reach out!
-
-**Łukasz Sadłowski**
+> Project summaries describe selected concepts, prototypes and workflows. Private source code, internal business data and confidential employer information are not published here.
