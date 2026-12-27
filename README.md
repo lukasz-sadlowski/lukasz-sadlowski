@@ -6,7 +6,7 @@
 
 I combine professional experience in logistics and business process management with practical applications of generative AI, low-code automation and data analytics. As a distribution logistics process coordinator, I map processes, identify inefficiencies and develop tools that support operational teams.
 
-My focus is on turning real business problems into useful, testable digital solutions — from AI agents and RPA workflows to reporting automation and independent digital products.
+My focus is on turning real business problems into useful, testable digital solutions — from AI agents grounded in business knowledge and connected to automation tools, to RPA workflows, reporting automation and independent digital products.
 
 ---
 
@@ -30,9 +30,11 @@ The source repository remains private.
 
 A knowledge-based AI assistant designed to support logistics operations and help users retrieve information in natural language.
 
-- Connect knowledge sources and design agent workflows.
-- Test responses, Teams integration and Adaptive Cards; assess data-access limitations.
-- **Technologies:** Microsoft Copilot Studio, SharePoint, Excel, Power Automate, Teams
+- Configured knowledge-based retrieval (RAG / knowledge grounding) and agent workflows in Copilot Studio.
+- Integrated tool calling with Power Automate and Office Scripts to retrieve a specific Excel record by an exact index match, rather than relying on generative interpretation of tabular data.
+- Combined knowledge retrieval with deterministic, index-based lookups to reduce the risk of incorrect AI-generated answers.
+- Tested responses, Teams integration and Adaptive Cards; assessed data-access limitations.
+- **Technologies:** Microsoft Copilot Studio, SharePoint, Excel, Power Automate, Office Scripts, Teams
 
 ### ⚙️ SAP Order Processing Automation
 
@@ -67,8 +69,8 @@ Reporting and ERP process improvements, including SAP data preparation, automate
 
 | Area | Tools and capabilities |
 | --- | --- |
-| **Generative AI** | Microsoft Copilot Studio, Microsoft 365 Copilot, AI agents, prompt design, knowledge sources, response testing |
-| **Automation & RPA** | Power Automate Cloud & Desktop, VBA, SAP GUI Scripting, workflow design, conditional logic |
+| **Generative AI** | Microsoft Copilot Studio, Microsoft 365 Copilot, AI agents, prompt design, RAG / knowledge grounding, tool calling, agent and workflow orchestration, response testing |
+| **Automation & RPA** | Power Automate Cloud & Desktop, Office Scripts, VBA, SAP GUI Scripting, workflow design, conditional logic, deterministic record retrieval |
 | **Data & analytics** | Power BI, Power Query, Excel, SAP BW, SQL fundamentals |
 | **Enterprise systems** | SAP ECC, SAP SRM, SharePoint, Outlook, Teams, Microsoft 365, Adaptive Cards |
 | **Digital products** | AI-assisted development, Cloudflare Workers, functional testing, iteration |
