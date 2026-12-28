@@ -2,7 +2,7 @@
 
 ### AI & Business Process Automation | Digital Transformation | Microsoft Power Platform
 
-**Toruń, Poland** · [LinkedIn](https://www.linkedin.com/in/%C5%82ukasz-sad%C5%82owski-6bb4a4175) · [Excivanta — live project](https://excivanta.sadlowski-lukasz85.workers.dev/)
+**Toruń, Poland** · [LinkedIn](https://www.linkedin.com/in/%C5%82ukasz-sad%C5%82owski-6bb4a4175) · [AI Career Twin — live portfolio](https://ai-career-twin.sadlowski-lukasz85.workers.dev) · [Excivanta — live project](https://excivanta.sadlowski-lukasz85.workers.dev/)
 
 I combine professional experience in logistics and business process management with practical applications of generative AI, low-code automation and data analytics. As a distribution logistics process coordinator, I map processes, identify inefficiencies and develop tools that support operational teams.
 
@@ -11,6 +11,17 @@ My focus is on turning real business problems into useful, testable digital solu
 ---
 
 ## Featured projects
+
+### 🤖 AI Career Twin — Interactive Professional Portfolio
+
+**Live application · Independent project**
+
+A bilingual interactive portfolio where recruiters can explore my professional background, ask my AI digital twin questions, review selected projects and compare documented competencies with role requirements.
+
+- **Features:** Evidence-grounded conversation, Job Match, downloadable CVs in Polish and English, project portfolio and a contact form
+- **Technologies:** OpenAI API, JavaScript, Cloudflare Workers, D1 and Turnstile
+- **My role:** Product definition, AI-assisted application development, deployment and functional testing
+- **[Visit AI Career Twin ↗](https://ai-career-twin.sadlowski-lukasz85.workers.dev)**
 
 ### 🌐 Excivanta — Independent Digital Platform
 
@@ -73,7 +84,7 @@ Reporting and ERP process improvements, including SAP data preparation, automate
 | **Automation & RPA** | Power Automate Cloud & Desktop, Office Scripts, VBA, SAP GUI Scripting, workflow design, conditional logic, deterministic record retrieval |
 | **Data & analytics** | Power BI, Power Query, Excel, SAP BW, SQL fundamentals |
 | **Enterprise systems** | SAP ECC, SAP SRM, SharePoint, Outlook, Teams, Microsoft 365, Adaptive Cards |
-| **Digital products** | AI-assisted development, Cloudflare Workers, functional testing, iteration |
+| **Digital products** | AI-assisted development with JavaScript and OpenAI API, Cloudflare Workers, D1, Turnstile, functional testing, deployment and iteration |
 | **Business processes** | Process mapping, requirements analysis, optimization, cross-functional collaboration |
 
 ## Professional background
